@@ -1,0 +1,15 @@
+{
+  "best_model": "Random Forest",
+  "training_rows": 2400,
+  "testing_rows": 600,
+  "metrics": {
+    "Model": "Random Forest",
+    "MAE": 10945.713461863932,
+    "RMSE": 22334.583494122948,
+    "R2": 0.9804805208055316,
+    "MAPE_percent": 13.821506330565908,
+    "CV_MAE_mean": 13602.448080945222,
+    "CV_MAE_std": 832.3150144740009
+  },
+  "data_note": "Synthetic demonstration dataset; replace with approved real sales data for business deployment."
+}
